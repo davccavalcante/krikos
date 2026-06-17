@@ -1,0 +1,43 @@
+@takk/krikos
+Copyright 2026 David C Cavalcante
+
+This product includes software developed by David C Cavalcante
+(https://takk.ag - davcavalcante@proton.me / say@takk.ag).
+
+Krikos is a universal, zero-runtime-dependency library and CLI for agent
+identity: a registry, capability declaration, an enforced lifecycle, and an
+append-only, hash-chained audit trail. The IAM primitive for fleets of Massive
+Intelligence (IM) agents and non-human entities (NHE).
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not
+use the software in this repository except in compliance with the License.
+A copy of the License is in the LICENSE file at the root of this repository,
+and is also available at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+────────────────────────────────────────────────────────────────────────────
+THIRD-PARTY COMPONENTS
+────────────────────────────────────────────────────────────────────────────
+
+Krikos has ZERO required runtime dependencies. Sibling integrations use
+OPTIONAL peer dependencies, matched structurally and never imported at
+runtime. Each is distributed under its own license:
+
+  - @takk/keymesh: Apache-2.0
+  - @takk/modelchain: Apache-2.0
+  - @takk/behavioralai: Apache-2.0
+  - @takk/noeticos: Apache-2.0
+  - @takk/racs: Apache-2.0
+  - @takk/gaptime: Apache-2.0
+
+The core package and every surface use only the runtime's built-in Web Crypto,
+the Node standard library (loaded lazily, Node only), and no third-party code.
+
+Development-only tooling (NOT shipped in the published package):
+
+  - tsup: MIT
+  - vitest: MIT
+  - typescript: Apache-2.0
+  - @biomejs/biome: MIT OR Apache-2.0
+  - publint: MIT

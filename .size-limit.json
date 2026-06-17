@@ -1,0 +1,64 @@
+[
+  {
+    "name": "@takk/krikos (ESM core)",
+    "path": "dist/index.js",
+    "limit": "12 kB",
+    "brotli": true,
+    "ignore": ["node:fs/promises", "node:path", "node:http", "node:crypto", "node:url"]
+  },
+  {
+    "name": "@takk/krikos (CJS core)",
+    "path": "dist/index.cjs",
+    "limit": "12 kB",
+    "brotli": true,
+    "ignore": ["node:fs/promises", "node:path", "node:http", "node:crypto", "node:url"]
+  },
+  {
+    "name": "@takk/krikos/a2a",
+    "path": "dist/a2a/index.js",
+    "limit": "3 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/krikos/vercel",
+    "path": "dist/vercel/index.js",
+    "limit": "2 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/krikos/mcp",
+    "path": "dist/mcp/index.js",
+    "limit": "2 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/krikos/integrations",
+    "path": "dist/integrations/index.js",
+    "limit": "2 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/krikos/store",
+    "path": "dist/store/index.js",
+    "limit": "2 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/krikos/web (ESM)",
+    "path": "dist/web/index.js",
+    "limit": "12 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/krikos/edge (ESM)",
+    "path": "dist/edge/index.js",
+    "limit": "12 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  }
+]
