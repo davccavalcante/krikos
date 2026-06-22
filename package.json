@@ -205,7 +205,7 @@
     "@takk/modelchain": "^1.0.0",
     "@takk/noeticos": "^1.0.0",
     "@takk/racs": "^1.0.0",
-    "@types/node": "^25.9.3",
+    "@types/node": "^25.9.4",
     "@vitest/coverage-v8": "^4.1.9",
     "publint": "^0.3.21",
     "size-limit": "^12.1.0",
